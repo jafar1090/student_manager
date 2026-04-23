@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "403505989381",
+    "project_id": "allinone-50d58",
+    "storage_bucket": "allinone-50d58.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403505989381:android:0842fa60f71eda5b34996c",
+        "android_client_info": {
+          "package_name": "com.example.aalinone_test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaNl3qRjafxRixU71UnD3MSuaNlrel88M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403505989381:android:7f26f2f4f12820e834996c",
+        "android_client_info": {
+          "package_name": "com.example.all_inone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaNl3qRjafxRixU71UnD3MSuaNlrel88M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403505989381:android:3ec8ac3e9d95c02a34996c",
+        "android_client_info": {
+          "package_name": "com.studentmanager.student_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaNl3qRjafxRixU71UnD3MSuaNlrel88M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
